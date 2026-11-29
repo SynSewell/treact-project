@@ -579,6 +579,14 @@ VALUES ↓
   align-items: center;
 }
 
+.value:nth-child(1) .value__img--wrapper {
+    background-color: #9ae6b4;
+}
+
+.value:nth-child(2) .value__img--wrapper {
+    background-color: #feb2b2;
+}
+
 .values__img {
   max-width: 50%;
 }
@@ -1273,9 +1281,7 @@ MOBILE RESPONSIVENESS ↓
     align-items: center;
   }
 
-  .value__name {
-    margin-left: 0;
-  }
+
 
   .quality__img--wrapper{
     max-width: 446px;
